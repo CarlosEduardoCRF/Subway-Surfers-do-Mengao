@@ -28,7 +28,7 @@
 
 ## ⚠️ Aviso
 
-Este é um projeto **não oficial**, feito por fã, sem ligação com o Clube de Regatas do Flamengo nem com os criadores do Subway Surfers. Feito apenas por diversão e amor ao Mengão. ❤️🖤
+Este é um projeto **não oficial**, feito por torcedor, sem ligação com o Clube de Regatas do Flamengo nem com os criadores do Subway Surfers. Feito apenas por diversão e amor ao Mengão. ❤️🖤
 
 ---
 

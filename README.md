@@ -32,4 +32,4 @@ Este é um projeto **não oficial**, feito por torcedor, sem ligação com o Clu
 
 ---
 
-Feito por **CarlosEduardoCRF** — uma vez Flamengo, sempre Flamengo! 🔴⚫
+Feito por **CarlosEduardoCRF** com **IA**— uma vez Flamengo, sempre Flamengo! 🔴⚫
